@@ -1,0 +1,44 @@
+# ITsMagic vertex data file
+# Version 1.0
+FLOAT [3]
+vertices
+-3.1299999
+x0
+1.3199999
+x0
+-0
+;
+FLOAT [3]
+normals
+-0.92138433
+x0
+0.38856167
+x0
+0
+;
+FLOAT [2]
+uvs
+0
+x1
+;
+FLOAT [3]
+tangents
+-1.0217838E-22
+x0
+6.7812984E18
+x0
+-2.74880699E16
+;
+FLOAT [3]
+bitangents
+1308.3228
+x0
+-1.14650931E9
+x0
+-1.3486394E-7
+;
+INT [1]
+triangles
+0
+;
+# isUVPaintPrepared:0
